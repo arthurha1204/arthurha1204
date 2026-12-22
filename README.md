@@ -9,59 +9,68 @@
 ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝    ╚══════╝╚═╝╚═╝     ╚═╝╚═╝  ╚═╝
 ```
 
-**&gt; Engenheiro de Software // APIs REST do zero**
-Full-stack · back-end · qualidade de software · segurança &amp; automação — Recife, PE
+**&gt; Software Engineer // Forward Deployed Engineer**<br>
+Software engineering · architecture · code quality — Recife, Brazil
 
 ```
 arthur@arch:~$ ./portfolio --start
-carregando módulos [ ok ] · uptime: 21 anos · shell: /bin/insurgência
+loading modules [ ok ] · uptime: 21 years · shell: /bin/insurgency
 ```
 
-[ ↓ ver currículo ](https://github.com/arthurha1204/arthurha1204/blob/main/Arthur-Lima-Curriculo.pdf) · [ gh github ](https://github.com/arthurha1204) · [ in linkedin ](https://linkedin.com/in/arthurlimatech/) · [ yt youtube ](https://youtube.com/@ArthurLimaTech) · [ @ email ](mailto:arthurhs1204@gmail.com)
+[ → portfolio ](https://arthurha1204.github.io/en.html) · [ ↓ résumé ](https://arthurha1204.github.io/assets/Arthur-Lima-Resume-EN.pdf) · [ in linkedin ](https://linkedin.com/in/arthurlimatech/) · [ yt youtube ](https://youtube.com/@ArthurLimaTech) · [ @ email ](mailto:arthurhs1204@gmail.com)
 
 </div>
 
 <br>
 
-### `~$ cat manifesto.txt`
+<div align="center">
 
-> tecnologia só faz sentido quando é **crítica**, **acessível** e **socialmente justa**.
-> busco aplicar essa visão criando sistemas seguros, éticos e orientados a impacto real.
-> — não existe código neutro. commit &amp; resist. **(Ⓐ)**
+## "You have a duty to share it with the world."
+
+<sub>— Aaron Swartz</sub>
+
+</div>
 
 <br>
 
-### `~$ cat about.md`
+### `~$ ./whoami --verbose`
 
-Engenheiro de software há pouco mais de 2 anos, 21 anos, Recife/PE. Antes de virar dev em tempo integral passei por suporte técnico, CRM e implementação — isso ajuda a pensar no sistema inteiro, não só no código que escrevo.
+<img align="right" width="300" src="https://arthurha1204.github.io/assets/arthur.jpg" alt="Arthur Lima at a window with a laptop, Recife in the background">
 
-- › atualmente em: **Soluttions** — full-stack (React · TypeScript · Node.js · PostgreSQL)
-- › cursando: Ciência da Computação (UNINTER) e Análise e Desenvolvimento de Sistemas (IFPE)
-- › fundador da [Comunidade IV](https://instagram.com/comunidade.iv), comunidade de tecnologia de Recife
-- › 1x Microsoft Azure Certified (AI-900)
-- › contato: arthurhs1204@gmail.com
+I'm **Arthur Lima**, from Recife. I like playing the bass guitar and I'm a fan of Angra, Pink Floyd and Jorge Ben Jor. I also like reading literature, especially Brazilian and Russian, and discovering new music.
+
+I'm a full stack software engineer and Forward Deployed Engineer. I build complete web systems: data modeling, REST APIs, interface, authentication, access control, automated tests and CI/CD deployment.
+
+I work directly with the client: I gather requirements, define scope, ship and keep evolving the solution. I also integrate systems and automate processes across platforms.
+
+My interest is in software architecture and code quality. I'm studying Systems Analysis and Development (IFPE) and Computer Science (Uninter).
+
+I believe information technology is also information and communication technology. That's why I was able to build some tech communities, such as [Comunidade IV](https://instagram.com/comunidade.iv) and the beginning of Google Developers Group in Recife, as well as others at my college and around downtown Recife, at Porto Digital. Let's talk!
+
+<br clear="right">
+
+<div align="center">
+
+<a href="https://www.youtube.com/watch?v=YJCLPysMDu4"><img width="70%" src="https://arthurha1204.github.io/assets/palco.jpg" alt="Arthur Lima giving a talk"></a>
+
+"doing what I love: sharing knowledge" · [watch on YouTube ↗](https://www.youtube.com/watch?v=YJCLPysMDu4)
+
+</div>
 
 <br>
 
 ### `~$ ls ./stack`
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,ts,js,nodejs,react,angular,spring,php,dotnet,postgres,mongodb,docker,git,linux,azure&theme=dark" alt="stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,react,postgres,docker,githubactions,vitest&theme=dark" height="48" alt="TypeScript, JavaScript, Node.js, Express, React, PostgreSQL, Docker, GitHub Actions, Vitest" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/playwright/playwright-original.svg" height="48" width="48" alt="Playwright" />
 </p>
 
 <br>
 
-### `~$ cat stats.log`
-
 <div align="center">
-  <img width="49%" src="./gh-stats.svg" alt="github stats" />
+  <img src="./pernambuco.gif" width="320" alt="Flag of Pernambuco waving, in pixel art" />
 </div>
-
-<div align="center">
-  <img width="100%" src="./gh-activity.svg" alt="contribution activity" />
-</div>
-
-<sub>gerado a partir da API do GitHub — atualiza rodando <code>gen_stats_svg.py</code></sub>
 
 <br>
 
@@ -72,9 +81,3 @@ Engenheiro de software há pouco mais de 2 anos, 21 anos, Recife/PE. Antes de vi
   <a href="https://youtube.com/@ArthurLimaTech"><img src="https://img.shields.io/badge/youtube-000000?style=for-the-badge&logo=youtube&logoColor=00ff5f" alt="youtube" /></a>
   <a href="mailto:arthurhs1204@gmail.com"><img src="https://img.shields.io/badge/gmail-000000?style=for-the-badge&logo=gmail&logoColor=00ff5f" alt="email" /></a>
 </p>
-
-<br>
-
-<div align="center">
-<sub>© 2026 Arthur Lima — Recife/PE · feito no terminal, servido em markdown</sub>
-</div>
