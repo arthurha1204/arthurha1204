@@ -49,19 +49,9 @@ I believe information technology is also information and communication technolog
 
 <br clear="right">
 
-<div align="center">
-
-<a href="https://www.youtube.com/watch?v=YJCLPysMDu4"><img width="70%" src="https://arthurha1204.github.io/assets/palco.jpg" alt="Arthur Lima giving a talk"></a>
-
-"doing what I love: sharing knowledge" · [watch on YouTube ↗](https://www.youtube.com/watch?v=YJCLPysMDu4)
-
-</div>
-
-<br>
-
 ### `~$ ls ./stack`
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,react,postgres,docker,githubactions,vitest&theme=dark" height="48" alt="TypeScript, JavaScript, Node.js, Express, React, PostgreSQL, Docker, GitHub Actions, Vitest" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/playwright/playwright-original.svg" height="48" width="48" alt="Playwright" />
 </p>
